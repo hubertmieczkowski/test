@@ -1,0 +1,30 @@
+
+"""
+Napisz funkcję pobierz_wartosc(slownik,
+klucz) , która bezpiecznie zwraca wartość dla danego klucza. Jeśli klucza nie ma, funkcja
+nie powinna rzucać błędu, tylko zwracać None . Zrób to bez użycia try...except
+(wskazówka: metoda .get() ). Następnie napisz drugą wersję z użyciem try...except
+KeyError
+"""
+
+"""
+def pobierz_wartosc(slownik, klucz):
+    return slownik.get(klucz)
+
+dane = {"imie": "Jan", "wiek": 25}
+
+print(pobierz_wartosc(dane, "imie"))   
+print(pobierz_wartosc(dane, "miasto")) 
+"""
+
+
+def pobierz_wartosc_try(slownik, klucz):
+    try:
+        return slownik[klucz]
+    except KeyError:
+        return None
+    
+dane = {"imie": "Jan", "wiek": 25}
+
+print(pobierz_wartosc_try(dane, "wiek"))  
+print(pobierz_wartosc_try(dane, "adres"))  
